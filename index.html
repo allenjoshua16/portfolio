@@ -191,6 +191,7 @@
     <li><a href="#about">About</a></li>
     <li><a href="#experience">Experience</a></li>
     <li><a href="#projects">Projects</a></li>
+    <li><a href="#opensource">Open Source</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#education">Education</a></li>
     <li><a href="#contact" class="nav-cta">Contact</a></li>
@@ -201,6 +202,7 @@
   <a href="#about" onclick="closeMenu()">About</a>
   <a href="#experience" onclick="closeMenu()">Experience</a>
   <a href="#projects" onclick="closeMenu()">Projects</a>
+  <a href="#opensource" onclick="closeMenu()">Open Source</a>
   <a href="#skills" onclick="closeMenu()">Skills</a>
   <a href="#education" onclick="closeMenu()">Education</a>
   <a href="#contact" class="nav-cta" onclick="closeMenu()">Contact</a>
@@ -247,13 +249,13 @@
   <h2>About Me</h2>
   <div class="about-text">
     <p>I'm <strong>Allen Joshua</strong> — a Data Analyst and Data Science graduate student at the <strong>University of Texas at Arlington</strong>, graduating December 2026. My work sits at the intersection of <strong>data analytics, applied machine learning, and AI-powered decision systems</strong> — combining SQL, Python, Power BI, and modern generative AI workflows to turn complex data into actionable strategy.</p>
-    <p>I'm currently leading a <strong>3-person capstone project</strong> (in collaboration with UTA's Office of Information Technology) aimed at a real-world data science application and a target publication. Alongside my coursework, I actively contribute to open-source AI governance and evaluation tooling — including a merged pull request in Microsoft's Agent Governance Toolkit and an open issue in Google's ADK-Python.</p>
+    <p>I'm currently part of a <strong>3-person capstone team</strong> partnered with UT Arlington's Office of Information Technology, analyzing 18 months of ServiceNow ticket history to help IT staff find the right team for a support ticket faster. My focus is the data foundation: validating ticket records and mapping how the system's fields have changed over time so the team's findings hold up. Alongside my coursework, I contribute to open-source tooling for evaluating and monitoring AI systems, including a merged pull request in Microsoft's Agent Governance Toolkit.</p>
     <p>My research background includes a published <strong>IEEE conference paper</strong> (I2CT 2024) on deep learning for urban health prediction, and a Vision Transformer robustness project that won the <strong>"Most Novel & Creative Award"</strong> in my advanced AI class at UTA. I approach data not just as numbers to visualize, but as signals that need reasoning, evaluation, and human-centered interpretation.</p>
     <p>I'm driven by curiosity, experimentation, and the belief that the future belongs to professionals who can combine <strong>data, AI, and critical thinking</strong> into systems that genuinely help people make better decisions.</p>
     <div class="about-badges">
       <div class="about-badge"><span class="dot"></span>IEEE I2CT 2024 Publication</div>
       <div class="about-badge"><span class="dot"></span>Merged PR — Microsoft Agent Governance Toolkit</div>
-      <div class="about-badge"><span class="dot"></span>MS Capstone in progress (Fall 2026)</div>
+      <div class="about-badge"><span class="dot"></span>UTA OIT Capstone Partnership (Fall 2026)</div>
     </div>
   </div>
 </div>
@@ -276,9 +278,9 @@
       </div>
     </div>
     <ul class="exp-list">
-      <li>Leading a <strong>3-person team</strong> (with faculty advisor guidance) building a real-world data science application in partnership with UTA's Office of Information Technology.</li>
-      <li>Scoping the project toward a <strong>target publication</strong>, applying the same rigor as prior published work.</li>
-      <li>Deliverables include a project proposal, midterm presentation, and a final paper — following a structured 4-month capstone timeline.</li>
+      <li>Partnered with UTA's <strong>Office of Information Technology</strong> on "Where Tickets Go to Be Resolved" — analyzing 18 months of ServiceNow ticket history to understand how support tickets get routed to the right team.</li>
+      <li>Own the <strong>data-foundation work</strong>: auditing field coverage before and after a schema change in the ticketing system, assessing which historical records are usable, and mapping how routing fields have changed over time.</li>
+      <li>Presented the team's first progress review to OIT in October 2026, working in a <strong>3-person team</strong> with weekly check-ins through the semester.</li>
     </ul>
   </div>
 
@@ -319,12 +321,12 @@
         <span class="proj-date">2026</span>
       </div>
       <ul class="proj-bullets">
-        <li>Built an <strong>AI-generated image detection pipeline</strong> using a cascade architecture — FastPath filter → Hybrid CNN-ViT classifier → Guard MLP with LoRA fine-tuning.</li>
-        <li>Validated end-to-end performance on <strong>Qualcomm Snapdragon hardware</strong> for on-device inference.</li>
-        <li>Finalizing RAG-based forensic evidence lookup and fine-tuning for newer generative models (SDXL, DALL-E 3, Midjourney v6).</li>
+        <li>Built an <strong>AI-generated image detection pipeline</strong> that flags whether a photo was likely created by AI, using a multi-stage model design for speed and accuracy.</li>
+        <li>Validated performance on real mobile hardware (<strong>Qualcomm Snapdragon</strong>) so detection can run directly on-device.</li>
+        <li>Currently extending the system to recognize images from newer AI image generators.</li>
       </ul>
       <div class="proj-tags">
-        <span class="proj-tag">Python</span><span class="proj-tag">CNN-ViT</span><span class="proj-tag">LoRA</span><span class="proj-tag">Edge Inference</span>
+        <span class="proj-tag">Python</span><span class="proj-tag">Computer Vision</span><span class="proj-tag">Image Detection</span>
       </div>
       <div class="proj-footer"><span class="proj-status">Repo link coming soon</span></div>
     </div>
@@ -357,12 +359,12 @@
         <span class="proj-date">2026</span>
       </div>
       <ul class="proj-bullets">
-        <li>Built a full-stack <strong>AI data storytelling platform</strong> (FastAPI + React) using a 7-stage multi-agent LLM orchestration pipeline.</li>
-        <li>Designed a unified LLM layer supporting Groq, Gemini, and Ollama with automatic fallback.</li>
+        <li>Built a full-stack <strong>AI data storytelling platform</strong> (Python backend, React frontend) that turns a raw dataset into a written narrative report.</li>
+        <li>Designed the backend to work with multiple AI providers (Groq, Gemini, Ollama), automatically switching if one is unavailable.</li>
         <li>Deployed live — backend on Render, frontend on Vercel.</li>
       </ul>
       <div class="proj-tags">
-        <span class="proj-tag">FastAPI</span><span class="proj-tag">React</span><span class="proj-tag">LLM Orchestration</span>
+        <span class="proj-tag">Python</span><span class="proj-tag">React</span><span class="proj-tag">Full-Stack</span>
       </div>
       <div class="proj-footer">
         <a href="https://github.com/allenjoshua16/datastory" target="_blank" class="proj-link">↗ View Repo</a>
@@ -371,6 +373,23 @@
 
     <div class="project-card">
       <div class="proj-num">PROJECT · 04</div>
+      <div class="proj-top">
+        <h3 class="proj-title">AI Research Agent</h3>
+        <span class="proj-date">2026</span>
+      </div>
+      <ul class="proj-bullets">
+        <li>Built an automated research workflow: a simple form (topic + time period) triggers an AI agent that researches the topic and writes a summary.</li>
+        <li>The workflow converts the summary into narrated audio, emails it automatically, and logs each request to a Google Sheet.</li>
+        <li>Built with <strong>n8n</strong>, a low-code workflow automation tool, connected to external AI APIs.</li>
+      </ul>
+      <div class="proj-tags">
+        <span class="proj-tag">n8n</span><span class="proj-tag">Workflow Automation</span>
+      </div>
+      <div class="proj-footer"><span class="proj-status">Repo coming soon</span></div>
+    </div>
+
+    <div class="project-card">
+      <div class="proj-num">PROJECT · 05</div>
       <div class="proj-top">
         <h3 class="proj-title">Retail Sales Analytics</h3>
         <span class="proj-date">Jan 2026</span>
@@ -393,8 +412,63 @@
 
 <hr class="section-divider">
 
-<div class="section" id="skills">
+<div class="section" id="opensource">
   <div class="section-num">03</div>
+  <h2>Open Source Contributions</h2>
+  <div class="projects-grid">
+
+    <div class="project-card">
+      <div class="proj-top">
+        <h3 class="proj-title">Microsoft Agent Governance Toolkit</h3>
+        <span class="proj-date">Merged PR</span>
+      </div>
+      <ul class="proj-bullets">
+        <li>Added data-drift detection checks that compare current data against a baseline, helping teams catch when a model's input data has shifted.</li>
+        <li>A follow-up contribution extending this work is in review.</li>
+      </ul>
+      <div class="proj-tags">
+        <span class="proj-tag">Python</span><span class="proj-tag">Data Quality</span>
+      </div>
+      <div class="proj-footer">
+        <a href="https://github.com/microsoft/agent-governance-toolkit/pull/2858" target="_blank" class="proj-link">↗ View PR</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="proj-top">
+        <h3 class="proj-title">Google ADK-Python</h3>
+        <span class="proj-date">Issue #4794</span>
+      </div>
+      <ul class="proj-bullets">
+        <li>Proposed an option to ignore specific arguments when evaluating whether an AI agent called the right tools in the right order.</li>
+      </ul>
+      <div class="proj-tags">
+        <span class="proj-tag">Python</span><span class="proj-tag">AI Evaluation</span>
+      </div>
+      <div class="proj-footer"><span class="proj-status">Open issue</span></div>
+    </div>
+
+    <div class="project-card">
+      <div class="proj-top">
+        <h3 class="proj-title">agentrust-io</h3>
+        <span class="proj-date">Invited Contributor</span>
+      </div>
+      <ul class="proj-bullets">
+        <li>Invited to contribute to an open-source project focused on monitoring and auditing AI agents.</li>
+      </ul>
+      <div class="proj-tags">
+        <span class="proj-tag">Python</span><span class="proj-tag">AI Governance</span>
+      </div>
+      <div class="proj-footer"><span class="proj-status">In progress</span></div>
+    </div>
+
+  </div>
+</div>
+
+<hr class="section-divider">
+
+<div class="section" id="skills">
+  <div class="section-num">04</div>
   <h2>Skills</h2>
   <div class="skills-grid">
     <div class="skill-group">
@@ -433,7 +507,7 @@
 <hr class="section-divider">
 
 <div class="section" id="education">
-  <div class="section-num">04</div>
+  <div class="section-num">05</div>
   <h2>Education</h2>
   <div class="edu-grid">
     <div class="edu-card">
@@ -443,7 +517,7 @@
       </div>
       <div class="edu-school"><a href="https://www.uta.edu/" target="_blank">University of Texas at Arlington</a></div>
       <div class="edu-location">📍 Arlington, Texas, USA</div>
-      <div class="edu-course"><strong>Capstone</strong> &nbsp; DASC 5309 — real-world data science application w/ UTA OIT, targeting publication</div>
+      <div class="edu-course"><strong>Capstone</strong> &nbsp; DASC 5309 — ServiceNow ticket-routing analysis with UTA's Office of Information Technology</div>
     </div>
     <div class="edu-card">
       <div class="edu-top">
@@ -470,7 +544,7 @@
 
 <div id="contact-section">
   <div class="contact-inner" id="contact">
-    <div class="section-num">05</div>
+    <div class="section-num">06</div>
     <h2>Contact</h2>
     <div class="contact-grid">
       <a href="mailto:allenjoshua1217@gmail.com" class="contact-card">
